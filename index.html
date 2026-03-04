@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang = en>
+    <head>
+        <title>Pokemon API Assignment</title>
+        <link rel = "stylesheet" href="HW9.css">
+        <script src="HW9JS.js"></script>
+    </head>
+
+    <body>
+        <h1>Name or ID</h1>
+
+        <input type="text" id = "pokemonName" placeholder="">
+        <button onclick="fetchPokemon()">Find</button>
+
+        <div class="image">
+            <img src="" alt="Sprite" id = "pokemonImage">
+        </div>   
+        
+        <audio id = "pokemonAudio" controls src=""></audio>
+
+        <div>
+            <select name="choiceOfMove" id="move1"></select>
+            <select name="choiceOfMove" id="move2"></select>
+            <select name="choiceOfMove" id="move3"></select>
+            <select name="choiceOfMove" id="move4"></select>
+        </div>
+
+        <button class = "buttonPadding" onclick="addPokemonToTeam()">Add to Team</button>
+        <div id = "addToTeam"></div>
+        
+        
+    </body>
+
+</html>
